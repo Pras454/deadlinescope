@@ -1,0 +1,5 @@
+time_ns,thread,priority,event,detail
+1000000,ctrl,40,release,period_ns=5000000
+2000000,ctrl,40,complete,
+6000000,ctrl,40,release,period_ns=5000000
+7000000,ctrl,40,complete,

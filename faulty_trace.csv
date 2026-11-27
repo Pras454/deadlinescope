@@ -1,0 +1,10 @@
+time_ns,thread,priority,event,detail
+1000000,ctrl,40,release,period_ns=5000000
+1500000,logger,10,lock_acquire,resource=bus
+2000000,ctrl,40,lock_block,resource=bus
+2500000,telemetry,20,run,
+8000000,logger,10,lock_release,resource=bus
+8100000,ctrl,40,lock_acquire,resource=bus
+9000000,ctrl,40,complete,
+10000000,ctrl,40,release,period_ns=5000000
+11000000,ctrl,40,complete,
